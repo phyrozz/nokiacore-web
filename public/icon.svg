@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs></defs>
+  <!-- Primary: circle diameter 40 (r=20) centered at 32,32 -->
+  <g>
+    <circle cx="32" cy="32" r="20" fill="#000000" />
+    <!-- Keypad dots: 3x3 grid of 6px circles aligned to 4px grid (centers at 24/32/40 and 28/36/44 y) -->
+    <g fill="#FFFFFF">
+      <circle cx="24" cy="24" r="3" />
+      <circle cx="32" cy="24" r="3" />
+      <circle cx="40" cy="24" r="3" />
+      <circle cx="24" cy="32" r="3" />
+      <circle cx="32" cy="32" r="3" />
+      <circle cx="40" cy="32" r="3" />
+      <circle cx="24" cy="40" r="3" />
+      <circle cx="32" cy="40" r="3" />
+      <circle cx="40" cy="40" r="3" />
+    </g>
+  </g>
+</svg>
